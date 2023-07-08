@@ -3,7 +3,7 @@ Welcome to the 1BTokensLLM wiki!
 
 Here my first experimental code of LongNet:
 
-import torch
+`import torch
 import torch.nn as nn
 from tqdm import tqdm
 
@@ -79,4 +79,4 @@ class LongNet(nn.Module):
         except Exception as e:
             with open("errors.txt", "a", encoding="utf-8") as f:
                 f.write(str(e) + "\n")
-            print("Error occurred! Please check errors.txt file for details.")
+            print("Error occurred! Please check errors.txt file for details.")`
